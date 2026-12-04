@@ -5,7 +5,7 @@ function Hero() {
         <p className="hero-greeting">HELLO, I'M</p>
 
         <h1>
-          IGOCHE Joseph 
+          IGOCHE ENEJO JOSEPH
           <br />
           <span>Frontend Developer</span>
         </h1>
